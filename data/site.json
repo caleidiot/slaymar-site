@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T22:31:48.608Z",
+  "updated": "2026-12-05T07:51:42.228Z",
   "team": {
     "name": "Slaymar FC",
     "id": "26983581"
@@ -11,7 +11,12 @@
     "name": "Unley/Immanuel - Thursday Senior Open Futsal A/B Grade",
     "url": "https://websites.mygameday.app/comp_info.cgi?c=0-10486-0-664406-0&pool=1&a=LADDER"
   },
-  "next": null,
+  "next": {
+    "datetime": "2026-12-10T20:30:00+10:30",
+    "opponent": "Brazukas",
+    "venue": "Unley Court 1",
+    "round": 1
+  },
   "fixtures": [
     {
       "round": 1,
@@ -90,6 +95,17 @@
       "bye": false,
       "us": 8,
       "them": 6
+    },
+    {
+      "round": 1,
+      "stage": "Regular Season",
+      "date": "2026-12-10",
+      "datetime": "2026-12-10T20:30:00+10:30",
+      "venue": "Unley Court 1",
+      "opponent": "Brazukas",
+      "bye": false,
+      "us": null,
+      "them": null
     }
   ],
   "results": [

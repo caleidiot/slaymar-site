@@ -292,6 +292,17 @@
       "bye": false,
       "us": 8,
       "them": 6
+    },
+    {
+      "round": 1,
+      "stage": "Regular Season",
+      "date": "2026-12-10",
+      "datetime": "2026-12-10T20:30:00+10:30",
+      "venue": "Unley Court 1",
+      "opponent": "Brazukas",
+      "bye": false,
+      "us": null,
+      "them": null
     }
   ],
   "squad": [
@@ -331,5 +342,5 @@
       "last": "2026-12-03"
     }
   ],
-  "archived": "2026-12-04T22:31:45.539Z"
+  "archived": "2026-12-05T07:51:38.629Z"
 }
