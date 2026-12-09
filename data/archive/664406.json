@@ -303,6 +303,17 @@
       "bye": false,
       "us": null,
       "them": null
+    },
+    {
+      "round": 1,
+      "stage": "Regular Season",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T20:30:00+10:30",
+      "venue": "Immanuel Court 3",
+      "opponent": "WOSSC Wombats",
+      "bye": false,
+      "us": null,
+      "them": null
     }
   ],
   "squad": [
@@ -342,5 +353,5 @@
       "last": "2026-12-03"
     }
   ],
-  "archived": "2026-12-08T23:35:23.332Z"
+  "archived": "2026-12-09T11:28:43.215Z"
 }
