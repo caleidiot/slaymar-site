@@ -8,210 +8,210 @@
     "id": "6046520",
     "name": "Summer 2026/27"
   },
-  "position": 9,
+  "position": 10,
   "teams": 15,
   "record": {
     "w": 2,
     "d": 0,
-    "l": 3,
-    "f": 25,
-    "a": 41
+    "l": 4,
+    "f": 30,
+    "a": 51
   },
   "ladder": [
     {
       "pos": 1,
       "team": "The Ants FC",
-      "p": 10,
-      "w": 8,
+      "p": 11,
+      "w": 9,
       "b": 0,
       "d": 0,
       "l": 2,
-      "f": 78,
-      "a": 55,
-      "gd": 23,
-      "pts": 26
+      "f": 93,
+      "a": 62,
+      "gd": 31,
+      "pts": 29
     },
     {
       "pos": 2,
       "team": "RKO Reborn",
-      "p": 10,
-      "w": 8,
+      "p": 11,
+      "w": 9,
       "b": 0,
       "d": 0,
       "l": 1,
-      "f": 69,
-      "a": 41,
-      "gd": 28,
-      "pts": 25
+      "f": 80,
+      "a": 45,
+      "gd": 35,
+      "pts": 28
     },
     {
       "pos": 3,
       "team": "Fillis Mis",
-      "p": 10,
-      "w": 6,
+      "p": 11,
+      "w": 7,
       "b": 1,
       "d": 1,
       "l": 2,
-      "f": 71,
+      "f": 77,
       "a": 38,
-      "gd": 33,
-      "pts": 24
+      "gd": 39,
+      "pts": 27
     },
     {
       "pos": 4,
       "team": "Adelaide united fc",
-      "p": 9,
-      "w": 6,
+      "p": 10,
+      "w": 7,
       "b": 1,
       "d": 1,
       "l": 0,
-      "f": 62,
-      "a": 24,
-      "gd": 38,
-      "pts": 22
+      "f": 68,
+      "a": 27,
+      "gd": 41,
+      "pts": 25
     },
     {
       "pos": 5,
       "team": "WOSSC Wombats",
-      "p": 9,
+      "p": 10,
       "w": 6,
-      "b": 0,
+      "b": 1,
       "d": 0,
       "l": 3,
       "f": 88,
       "a": 64,
       "gd": 24,
-      "pts": 21
+      "pts": 23
     },
     {
       "pos": 6,
-      "team": "Dice FC",
-      "p": 10,
-      "w": 4,
-      "b": 1,
-      "d": 1,
-      "l": 4,
-      "f": 48,
-      "a": 40,
-      "gd": 8,
-      "pts": 20
-    },
-    {
-      "pos": 7,
-      "team": "Unley Browns Ressies",
-      "p": 10,
-      "w": 4,
-      "b": 1,
-      "d": 1,
-      "l": 4,
-      "f": 53,
-      "a": 49,
-      "gd": 4,
-      "pts": 20
-    },
-    {
-      "pos": 8,
-      "team": "Unathletico Madrid",
+      "team": "Brazukas",
       "p": 10,
       "w": 5,
       "b": 1,
-      "d": 0,
+      "d": 1,
+      "l": 3,
+      "f": 62,
+      "a": 57,
+      "gd": 5,
+      "pts": 22
+    },
+    {
+      "pos": 7,
+      "team": "Unathletico Madrid",
+      "p": 11,
+      "w": 5,
+      "b": 1,
+      "d": 1,
       "l": 3,
       "f": 47,
       "a": 44,
       "gd": 3,
-      "pts": 20
+      "pts": 22
     },
     {
-      "pos": 9,
-      "team": "Slaymar FC",
-      "p": 10,
-      "w": 5,
-      "b": 0,
-      "d": 0,
-      "l": 5,
-      "f": 60,
-      "a": 68,
-      "gd": -8,
-      "pts": 20
-    },
-    {
-      "pos": 10,
-      "team": "Brazukas",
-      "p": 9,
+      "pos": 8,
+      "team": "Unley Browns Ressies",
+      "p": 11,
       "w": 4,
       "b": 1,
       "d": 1,
-      "l": 3,
-      "f": 52,
-      "a": 52,
+      "l": 5,
+      "f": 56,
+      "a": 55,
+      "gd": 1,
+      "pts": 21
+    },
+    {
+      "pos": 9,
+      "team": "Dice FC",
+      "p": 11,
+      "w": 4,
+      "b": 1,
+      "d": 1,
+      "l": 5,
+      "f": 55,
+      "a": 55,
       "gd": 0,
-      "pts": 19
+      "pts": 21
+    },
+    {
+      "pos": 10,
+      "team": "Slaymar FC",
+      "p": 11,
+      "w": 5,
+      "b": 0,
+      "d": 0,
+      "l": 6,
+      "f": 65,
+      "a": 78,
+      "gd": -13,
+      "pts": 21
     },
     {
       "pos": 11,
       "team": "Avas Army",
-      "p": 10,
+      "p": 11,
       "w": 3,
       "b": 0,
       "d": 1,
-      "l": 5,
+      "l": 6,
       "f": 75,
-      "a": 76,
-      "gd": -1,
-      "pts": 16
+      "a": 82,
+      "gd": -7,
+      "pts": 17
     },
     {
       "pos": 12,
-      "team": "Indoor Bleagles",
-      "p": 10,
-      "w": 2,
-      "b": 1,
+      "team": "Placeholder",
+      "p": 6,
+      "w": 5,
+      "b": 0,
       "d": 0,
-      "l": 7,
-      "f": 48,
-      "a": 78,
-      "gd": -30,
-      "pts": 15
+      "l": 1,
+      "f": 55,
+      "a": 26,
+      "gd": 29,
+      "pts": 16
     },
     {
       "pos": 13,
       "team": "The Caper Mates",
-      "p": 10,
+      "p": 11,
       "w": 2,
       "b": 1,
-      "d": 0,
+      "d": 1,
       "l": 6,
       "f": 43,
       "a": 59,
       "gd": -16,
-      "pts": 14
+      "pts": 16
     },
     {
       "pos": 14,
-      "team": "Placeholder",
-      "p": 5,
-      "w": 4,
-      "b": 0,
+      "team": "Indoor Bleagles",
+      "p": 11,
+      "w": 2,
+      "b": 1,
       "d": 0,
-      "l": 1,
-      "f": 47,
-      "a": 23,
-      "gd": 24,
-      "pts": 13
+      "l": 8,
+      "f": 52,
+      "a": 89,
+      "gd": -37,
+      "pts": 16
     },
     {
       "pos": 15,
       "team": "Barts Men",
-      "p": 3,
+      "p": 4,
       "w": 1,
       "b": 0,
       "d": 0,
-      "l": 2,
-      "f": 25,
-      "a": 19,
-      "gd": 6,
-      "pts": 5
+      "l": 3,
+      "f": 28,
+      "a": 27,
+      "gd": 1,
+      "pts": 6
     }
   ],
   "fixtures": [
@@ -301,8 +301,8 @@
       "venue": "Unley Court 1",
       "opponent": "Brazukas",
       "bye": false,
-      "us": null,
-      "them": null
+      "us": 5,
+      "them": 10
     },
     {
       "round": 1,
@@ -329,8 +329,8 @@
     },
     {
       "name": "C Marinos",
-      "games": 3,
-      "last": "2026-11-26"
+      "games": 4,
+      "last": "2026-12-10"
     },
     {
       "name": "G Shakes",
@@ -344,14 +344,14 @@
     },
     {
       "name": "J Smith",
-      "games": 3,
-      "last": "2026-12-03"
+      "games": 4,
+      "last": "2026-12-10"
     },
     {
       "name": "W Plagakis",
-      "games": 4,
-      "last": "2026-12-03"
+      "games": 5,
+      "last": "2026-12-10"
     }
   ],
-  "archived": "2026-12-10T03:06:53.280Z"
+  "archived": "2026-12-10T18:18:04.513Z"
 }
