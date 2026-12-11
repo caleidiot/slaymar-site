@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T18:18:08.267Z",
+  "updated": "2026-12-11T10:55:34.521Z",
   "team": {
     "name": "Slaymar FC",
     "id": "26983581"
@@ -114,6 +114,17 @@
       "datetime": "2026-12-17T20:30:00+10:30",
       "venue": "Immanuel Court 3",
       "opponent": "WOSSC Wombats",
+      "bye": false,
+      "us": null,
+      "them": null
+    },
+    {
+      "round": 1,
+      "stage": "Regular Season",
+      "date": "2027-01-07",
+      "datetime": "2027-01-07T19:40:00+10:30",
+      "venue": "Unley Court 3",
+      "opponent": "Adelaide united fc",
       "bye": false,
       "us": null,
       "them": null
