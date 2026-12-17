@@ -8,8 +8,8 @@
     "id": "6046520",
     "name": "Summer 2026/27"
   },
-  "position": 10,
-  "teams": 15,
+  "position": 9,
+  "teams": 13,
   "record": {
     "w": 2,
     "d": 0,
@@ -20,32 +20,19 @@
   "ladder": [
     {
       "pos": 1,
-      "team": "The Ants FC",
-      "p": 11,
+      "team": "RKO Reborn",
+      "p": 12,
       "w": 9,
       "b": 0,
-      "d": 0,
-      "l": 2,
-      "f": 93,
-      "a": 62,
-      "gd": 31,
-      "pts": 29
+      "d": 1,
+      "l": 1,
+      "f": 88,
+      "a": 53,
+      "gd": 35,
+      "pts": 30
     },
     {
       "pos": 2,
-      "team": "RKO Reborn",
-      "p": 11,
-      "w": 9,
-      "b": 0,
-      "d": 0,
-      "l": 1,
-      "f": 80,
-      "a": 45,
-      "gd": 35,
-      "pts": 28
-    },
-    {
-      "pos": 3,
       "team": "Fillis Mis",
       "p": 11,
       "w": 7,
@@ -58,7 +45,7 @@
       "pts": 27
     },
     {
-      "pos": 4,
+      "pos": 3,
       "team": "Adelaide united fc",
       "p": 10,
       "w": 7,
@@ -71,7 +58,7 @@
       "pts": 25
     },
     {
-      "pos": 5,
+      "pos": 4,
       "team": "WOSSC Wombats",
       "p": 10,
       "w": 6,
@@ -81,6 +68,19 @@
       "f": 88,
       "a": 64,
       "gd": 24,
+      "pts": 23
+    },
+    {
+      "pos": 5,
+      "team": "Unley Browns Ressies",
+      "p": 12,
+      "w": 4,
+      "b": 1,
+      "d": 2,
+      "l": 5,
+      "f": 56,
+      "a": 55,
+      "gd": 1,
       "pts": 23
     },
     {
@@ -111,19 +111,6 @@
     },
     {
       "pos": 8,
-      "team": "Unley Browns Ressies",
-      "p": 11,
-      "w": 4,
-      "b": 1,
-      "d": 1,
-      "l": 5,
-      "f": 56,
-      "a": 55,
-      "gd": 1,
-      "pts": 21
-    },
-    {
-      "pos": 9,
       "team": "Dice FC",
       "p": 11,
       "w": 4,
@@ -136,7 +123,7 @@
       "pts": 21
     },
     {
-      "pos": 10,
+      "pos": 9,
       "team": "Slaymar FC",
       "p": 11,
       "w": 5,
@@ -149,20 +136,20 @@
       "pts": 21
     },
     {
-      "pos": 11,
+      "pos": 10,
       "team": "Avas Army",
-      "p": 11,
+      "p": 12,
       "w": 3,
       "b": 0,
-      "d": 1,
+      "d": 2,
       "l": 6,
-      "f": 75,
-      "a": 82,
+      "f": 83,
+      "a": 90,
       "gd": -7,
-      "pts": 17
+      "pts": 19
     },
     {
-      "pos": 12,
+      "pos": 11,
       "team": "Placeholder",
       "p": 6,
       "w": 5,
@@ -175,20 +162,7 @@
       "pts": 16
     },
     {
-      "pos": 13,
-      "team": "The Caper Mates",
-      "p": 11,
-      "w": 2,
-      "b": 1,
-      "d": 1,
-      "l": 6,
-      "f": 43,
-      "a": 59,
-      "gd": -16,
-      "pts": 16
-    },
-    {
-      "pos": 14,
+      "pos": 12,
       "team": "Indoor Bleagles",
       "p": 11,
       "w": 2,
@@ -201,7 +175,7 @@
       "pts": 16
     },
     {
-      "pos": 15,
+      "pos": 13,
       "team": "Barts Men",
       "p": 4,
       "w": 1,
@@ -364,5 +338,5 @@
       "last": "2026-12-10"
     }
   ],
-  "archived": "2026-12-17T01:47:40.098Z"
+  "archived": "2026-12-17T09:55:28.560Z"
 }
